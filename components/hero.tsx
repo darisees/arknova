@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 const heroItems = [
   {
@@ -36,6 +39,47 @@ const heroItems = [
 ];
 
 export default function Hero() {
+  const fullText = "What's Next.";
+  const [displayText, setDisplayText] = useState("");
+
+  useEffect(() => {
+    let index = 0;
+    let deleting = false;
+    let timeout: NodeJS.Timeout;
+
+    const type = () => {
+      if (!deleting) {
+        setDisplayText(fullText.slice(0, index + 1));
+        index++;
+
+        if (index === fullText.length) {
+          deleting = true;
+
+          timeout = setTimeout(type, 2200);
+          return;
+        }
+
+        timeout = setTimeout(type, 90);
+      } else {
+        setDisplayText(fullText.slice(0, index - 1));
+        index--;
+
+        if (index === 0) {
+          deleting = false;
+
+          timeout = setTimeout(type, 500);
+          return;
+        }
+
+        timeout = setTimeout(type, 55);
+      }
+    };
+
+    timeout = setTimeout(type, 700);
+
+    return () => clearTimeout(timeout);
+  }, []);
+
   return (
     <section
       id="home"
@@ -43,7 +87,6 @@ export default function Hero() {
     >
       {/* Background glow */}
       <div className="pointer-events-none absolute -left-32 top-10 h-72 w-72 rounded-full bg-emerald-300/20 blur-3xl" />
-
       <div className="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-sky-300/20 blur-3xl" />
 
       <div className="site-container">
@@ -56,8 +99,11 @@ export default function Hero() {
               Infrastructure
               <br />
               for{" "}
-              <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
-                What&apos;s Next.
+              <span className="inline-block bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+                {displayText}
+                <span className="ml-1 inline-block animate-pulse text-emerald-500">
+                  |
+                </span>
               </span>
             </h1>
 
