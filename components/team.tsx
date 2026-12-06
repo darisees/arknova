@@ -25,7 +25,7 @@ const team = [
   {
     displayName: "Dilan",
     name: "Dhiya Alannafs",
-    role: "Business Lead",
+    role: "Operations Lead",
     image: "/team/dilan.jpeg",
     nim: "255150300111027",
     study: "Teknik Komputer",
@@ -34,7 +34,7 @@ const team = [
   {
     displayName: "Faiz",
     name: "Muhammad Faiz",
-    role: "Operations Lead",
+    role: "Business Lead",
     image: "/team/faiz.jpeg",
     nim: "255150301111018",
     study: "Teknik Komputer",
