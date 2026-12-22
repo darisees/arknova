@@ -11,6 +11,7 @@ Company website for **ARKNOVA**, a cloud infrastructure startup that offers secu
 | `/` | Hero, infrastructure challenges, how ARKNOVA works, technology stack, FAQ |
 | `/about` | Company story, why ARKNOVA, team |
 | `/products` | Product capabilities and workflow |
+| `/contact` | WhatsApp and Instagram contact |
 
 ## Tech stack
 
@@ -24,13 +25,18 @@ Company website for **ARKNOVA**, a cloud infrastructure startup that offers secu
 | Name | Role |
 | --- | --- |
 | Muhammad Haidar Abiyyah Yahya | Technology Lead |
-| Fathir Rachman Wicaksono | Product Lead |
+| Fathir Rachman Wicaksono ([@Tyraurus](https://github.com/Tyraurus)) | Product Lead |
 | Dhiya Alannafs | Operations Lead |
 | Muhammad Faiz | Business Lead |
 
 ## My role
 
-I designed and built this website end to end, from UI/UX design to the frontend code, with design ideas from Fathir. I also handled most of the project's technical work, while the other three members focused on the business side.
+I designed and built this website end to end, from UI/UX design to the frontend code, with design ideas from [Fathir](https://github.com/Tyraurus). I also handled most of the project's technical work, while the other three members focused on the business side.
+
+## Credits
+
+- **Logo** (`public/logo.png`): designed by Fathir Rachman Wicaksono ([@Tyraurus](https://github.com/Tyraurus)).
+- **UI/UX ideas** for the website: Fathir Rachman Wicaksono.
 
 ## Run locally
 
