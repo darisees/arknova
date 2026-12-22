@@ -1,8 +1,12 @@
 # ARKNOVA
 
-Company website for **ARKNOVA**, a cloud infrastructure startup that offers secure, reliable, and scalable infrastructure for growing teams. Built as a four-person academic project at Universitas Brawijaya (September to November 2026).
+Company website for **ARKNOVA**, a cloud infrastructure startup that offers secure, reliable, and scalable infrastructure for growing teams. It started as a four-person course project at Universitas Brawijaya (September to November 2026).
 
 **Live:** [arknovacloud.vercel.app](https://arknovacloud.vercel.app)
+
+![ARKNOVA home page](docs/screenshots/home.png)
+
+![ARKNOVA products page](docs/screenshots/products.png)
 
 ## Pages
 
