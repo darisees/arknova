@@ -125,17 +125,17 @@ export default function Hero() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href="#about"
-                className="group inline-flex items-center rounded-full bg-emerald-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-emerald-500/20 transition duration-300 hover:-translate-y-0.5 hover:bg-emerald-600 hover:shadow-xl"
+                className="ark-btn ark-btn-primary"
               >
                 Explore ARKNOVA
-                <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+                <span className="ark-btn-arrow" aria-hidden="true">
                   →
                 </span>
               </a>
 
               <a
                 href="#what-we-enable"
-                className="inline-flex items-center rounded-full border border-gray-200 bg-white px-6 py-3.5 text-sm font-semibold text-gray-700 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-emerald-300 hover:text-emerald-600"
+                className="ark-btn ark-btn-outline"
               >
                 What We Enable
               </a>

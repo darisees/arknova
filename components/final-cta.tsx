@@ -64,7 +64,7 @@ export default function FinalCTA() {
               pada product, innovation, dan growth.
             </p>
 
-            <a href="#contact" className="final-cta-button">
+            <a href="#contact" className="ark-btn ark-btn-primary mt-8">
               <span>Talk to ARKNOVA</span>
 
               <svg
@@ -72,7 +72,7 @@ export default function FinalCTA() {
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="1.7"
-                className="final-cta-arrow"
+                className="ark-btn-arrow"
                 aria-hidden="true"
               >
                 <path
