@@ -41,20 +41,6 @@ body {
   }
 }
 
-.hero-marquee {
-  animation: hero-marquee 28s linear infinite;
-}
-
-@keyframes hero-marquee {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(-50%);
-  }
-}
-
 /* =========================================
    SHARED TYPOGRAPHY
    One rule per text role, used on every page
@@ -401,16 +387,6 @@ body {
 
 .focus-architecture.focus-visible .focus-branch-line-right {
   animation: focus-line-draw 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.95s forwards;
-}
-
-@keyframes focus-line-draw {
-  from {
-    stroke-dashoffset: 760;
-  }
-
-  to {
-    stroke-dashoffset: 0;
-  }
 }
 
 /* =========================
@@ -1804,22 +1780,6 @@ body {
    CONTACT TRANSITION
 ======================================== */
 
-.faq-contact {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-  margin-top: 4rem;
-  padding-top: 2rem;
-  border-top: 1px solid #e5e7eb;
-  opacity: 0;
-  transform: translateY(14px);
-}
-
-.faq-contact-visible {
-  animation: faq-contact-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) 800ms forwards;
-}
-
 @keyframes faq-contact-in {
   from {
     opacity: 0;
@@ -1830,54 +1790,6 @@ body {
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-.faq-contact-question {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: 600;
-  color: #111827;
-}
-
-.faq-contact-description {
-  margin-top: 0.35rem;
-  font-size: 0.875rem;
-  color: #9ca3af;
-}
-
-/* ========================================
-   CONTACT BUTTON
-======================================== */
-
-.faq-contact-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-shrink: 0;
-  border: 1px solid #10b981;
-  border-radius: 9999px;
-  padding: 0.7rem 1.15rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #10b981;
-  text-decoration: none;
-  transition:
-    color 0.25s ease,
-    background-color 0.25s ease,
-    border-color 0.25s ease,
-    gap 0.25s ease;
-}
-
-.faq-contact-link:hover {
-  gap: 0.7rem;
-  border-color: #10b981;
-  background: #10b981;
-  color: #ffffff;
-}
-
-.faq-contact-arrow {
-  height: 18px;
-  width: 18px;
 }
 
 /* ========================================
@@ -1923,18 +1835,6 @@ body {
     padding-right: 2.5rem;
     padding-bottom: 1.25rem;
     font-size: 0.875rem;
-  }
-
-  .faq-contact {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 1rem;
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-  }
-
-  .faq-contact-link {
-    font-size: 0.9rem;
   }
 }
 
@@ -2647,12 +2547,6 @@ body {
    VISUAL
 ========================================= */
 
-.about-hero-visual {
-  position: relative;
-  width: 100%;
-  max-width: 720px;
-}
-
 .about-hero-image-frame {
   position: relative;
   z-index: 2;
@@ -2959,6 +2853,9 @@ body {
 ========================================= */
 
 .about-hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
   opacity: 0;
   transform: translateX(-24px);
 }
@@ -5116,36 +5013,6 @@ body {
 }
 
 /* =========================================================
-   MEMBER INFO
-========================================================= */
-
-.team-member-info {
-  margin-top: 1.4rem;
-}
-
-.team-member-info h3 {
-  margin: 0;
-
-  font-size: 1rem;
-
-  line-height: 1.35;
-
-  font-weight: 700;
-
-  color: #0f172a;
-}
-
-.team-member-info > p {
-  margin: 0.4rem 0 0;
-
-  font-size: 0.78rem;
-
-  font-weight: 600;
-
-  color: #10b981;
-}
-
-/* =========================================================
    PROFILE MODAL
 ========================================================= */
 
@@ -5681,17 +5548,6 @@ body {
   margin: 0;
   white-space: nowrap;
 }
-.team-section .team-header h2 {
-  display: block;
-  margin: 0;
-  opacity: 1;
-  visibility: visible;
-  transform: none;
-  animation: none;
-}
-.team-section .team-header h2 > span {
-  display: inline-block;
-}
 .team-section .team-header-description {
   max-width: 620px;
   margin: 1.7rem auto 0;
@@ -5723,25 +5579,18 @@ body {
 }
 }
 .team-section .team-header h2 {
+  display: block;
+  margin: 0;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  animation: none;
   padding-bottom: 0.08em;
   overflow: visible;
 }
 .team-section .team-header h2 > span {
+  display: inline-block;
   padding-bottom: 0.06em;
-}
-
-/* Team member name */
-.team-member-info h3 {
-  font-size: clamp(24px, 1.8vw, 28px);
-  line-height: 1.2;
-  font-weight: 700;
-}
-
-/* Team member role */
-.team-member-info > p {
-  font-size: 16px;
-  line-height: 1.5;
-  font-weight: 500;
 }
 
 /* Mobile adjustment */
@@ -5757,16 +5606,11 @@ body {
 
 /* Team member name */
 .team-member-info h3 {
+  margin: 0;
+  color: #0f172a;
   font-size: clamp(21px, 1.5vw, 24px);
   line-height: 1.25;
   font-weight: 700;
-}
-
-/* Team member role */
-.team-member-info > p {
-  font-size: 15px;
-  line-height: 1.5;
-  font-weight: 500;
 }
 
 /* Mobile adjustment */
@@ -5780,10 +5624,7 @@ body {
   }
 }
 
-/* ========================================
-   PROFILE MODAL - CLOSE BUTTON ALIGNMENT
-======================================== */
-
+/* Nudge the X slightly right and down */
 .team-profile-card .team-profile-close {
   display: flex !important;
   align-items: center !important;
@@ -5793,10 +5634,6 @@ body {
   text-align: center !important;
   font-family: Arial, sans-serif;
   font-size: 24px;
-}
-
-/* Nudge the X slightly right and down */
-.team-profile-card .team-profile-close {
   text-indent: 1px;
   padding-top: 2px !important;
 }
@@ -5829,6 +5666,10 @@ body {
 
 /* Warna role menjadi biru */
 .team-member-info > p {
+  margin: 0.4rem 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 500;
   color: #60a5fa !important;
 }
 
@@ -6101,30 +5942,8 @@ body {
   background: rgba(255, 255, 255, 0.38);
 }
 
-.architecture-window-controls {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-.architecture-window-controls span {
-  display: block;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #cbd5e1;
-}
-
 .architecture-window-controls span:first-child {
   background: #fda4af;
-}
-
-.architecture-window-controls span:nth-child(2) {
-  background: #fcd34d;
-}
-
-.architecture-window-controls span:nth-child(3) {
-  background: #6ee7b7;
 }
 
 .architecture-label {
@@ -6222,12 +6041,6 @@ body {
   margin: 0;
   color: #64748b;
   font-size: 12px;
-}
-
-.architecture-layer-index {
-  color: #94a3b8;
-  font-size: 9px;
-  white-space: nowrap;
 }
 
 /* ---------- Connected workflow ---------- */
@@ -6519,10 +6332,6 @@ body {
     font-size: 10px;
   }
 
-  .architecture-layer-index {
-    display: none;
-  }
-
   .architecture-capabilities {
     gap: 6px;
   }
@@ -6606,9 +6415,6 @@ body {
 /* ---------- Accessibility ---------- */
 
 @media (prefers-reduced-motion: reduce) {
-  .product-primary-button,
-  .product-secondary-button,
-  .product-text-link,
   .architecture-capability {
     transition: none;
   }
@@ -6621,6 +6427,7 @@ body {
 }
 
 .architecture-window-controls span {
+  background: #cbd5e1;
   position: relative;
   display: block;
   width: 7px;
@@ -7051,11 +6858,6 @@ body {
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
-}
-
-.pcm-node-icon--green {
-  color: #059669;
-  background: #e9f9f1;
 }
 
 .pcm-node-icon--blue {
