@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function FinalCTA() {
   const sectionRef = useRef<HTMLElement | null>(null);
@@ -64,7 +65,7 @@ export default function FinalCTA() {
               pada product, innovation, dan growth.
             </p>
 
-            <a href="#contact" className="ark-btn ark-btn-primary mt-8">
+            <Link href="/contact" className="ark-btn ark-btn-primary mt-8">
               <span>Talk to ARKNOVA</span>
 
               <svg
@@ -81,7 +82,7 @@ export default function FinalCTA() {
                   d="M4 10h11M11 5l5 5-5 5"
                 />
               </svg>
-            </a>
+            </Link>
           </div>
 
           {/* Photo */}

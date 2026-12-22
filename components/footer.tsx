@@ -6,6 +6,7 @@ const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Products", href: "/products" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const ecosystem = [
@@ -74,7 +75,7 @@ export default function Footer() {
               Ready to build what&apos;s next?
             </p>
 
-            <a href="#contact" className="footer-contact-link">
+            <Link href="/contact" className="footer-contact-link">
               Talk to ARKNOVA
               <svg
                 viewBox="0 0 20 20"
@@ -89,7 +90,7 @@ export default function Footer() {
                   d="M4 10h11M11 5l5 5-5 5"
                 />
               </svg>
-            </a>
+            </Link>
           </div>
         </div>
 
