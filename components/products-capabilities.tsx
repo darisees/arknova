@@ -144,6 +144,21 @@ function ProductsConceptMap({
 
           <div className="pcm-core-divider" />
 
+          <p className="pcm-hint">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.6a6 6 0 0 1-4.9-2.5L4.2 15a1.5 1.5 0 0 1 2.4-1.8L9 15.5" />
+            </svg>
+            Pilih salah satu kapabilitas untuk melihat detailnya.
+          </p>
+
           {/* Interactive capability selector */}
 
           <div
@@ -268,8 +283,8 @@ function ProductsConceptMap({
    ========================================= */
 
 export default function ProductsCapabilities() {
-  // Belum ada capability yang dipilih saat halaman dibuka.
-  const [activeId, setActiveId] = useState<CapabilityId | null>(null);
+  // Deploy langsung terbuka supaya pengunjung tahu kartu bisa dipilih.
+  const [activeId, setActiveId] = useState<CapabilityId | null>("deploy");
   const sectionRef = useRef<HTMLElement | null>(null);
   const [hasEnteredView, setHasEnteredView] = useState(false);
 
