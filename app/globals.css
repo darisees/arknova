@@ -456,10 +456,6 @@ body {
   box-shadow: 0 14px 35px rgba(96, 165, 250, 0.12);
 }
 
-/* =========================
-   ARKNOVA FOUNDATION
-========================= */
-
 /*
   ARKNOVA tidak punya animation reveal.
   Card langsung menjadi foundation utama.
@@ -1297,10 +1293,6 @@ body {
   }
 }
 
-/* ========================================
-   NODE POSITIONS
-======================================== */
-
 /* Docker */
 .technology-node-top-left {
   left: 10%;
@@ -2101,10 +2093,6 @@ body {
   max-width: 520px;
   margin-top: 1.75rem;
 }
-
-/* ========================================
-   BUTTON
-======================================== */
 
 /* ========================================
    PERSON
@@ -5158,10 +5146,6 @@ body {
 }
 
 /* =========================================================
-   VIEW PROFILE BUTTON
-========================================================= */
-
-/* =========================================================
    PROFILE MODAL
 ========================================================= */
 
@@ -5760,10 +5744,6 @@ body {
   font-weight: 500;
 }
 
-/* Discover button */
-
-/* Arrow interaction */
-
 /* Mobile adjustment */
 @media (max-width: 640px) {
   .team-member-info h3 {
@@ -5821,10 +5801,6 @@ body {
   padding-top: 2px !important;
 }
 
-/* ========================================
-   PROFILE MODAL - VERTICAL SPACING
-======================================== */
-
 /* Role */
 .team-profile-content .team-profile-role {
   margin-top: 8px !important;
@@ -5845,10 +5821,6 @@ body {
 .team-profile-content .team-profile-detail > span {
   margin-bottom: 6px;
 }
-
-/* ========================================
-   TEAM MEMBER - NAME & ROLE
-======================================== */
 
 /* Jarak foto ke nama */
 .team-member-info {
@@ -5886,10 +5858,6 @@ body {
 .team-section .team-profile-content .team-profile-role {
   margin-top: 0 !important;
 }
-
-/* ========================================
-   TEAM SECTION — SCROLL REVEAL
-======================================== */
 
 /* Header dan kartu menunggu sampai section terlihat */
 .team-section .team-header-label,
@@ -5939,11 +5907,6 @@ body {
     transition: none;
   }
 }
-
-/* ==================================================
-   ARKNOVA PRODUCTS
-   Clean light theme + two-layer architecture panel
-================================================== */
 
 /* ---------- Base ---------- */
 
@@ -6053,11 +6016,6 @@ body {
   gap: 16px;
   margin-top: 48px;
 }
-
-/* ==================================================
-   ARCHITECTURE VISUAL
-   Two actual elements: blue backing + main panel
-================================================== */
 
 /* Container for both layers */
 .product-hero-visual {
@@ -6768,11 +6726,6 @@ body {
     transform: none !important;
   }
 }
-
-/* ==================================================
-   ARKNOVA — PRODUCTS CAPABILITY EXPLORER
-   Complete consolidated stylesheet
-   ================================================== */
 
 /* ==================================================
    1. SECTION & INTRODUCTION
@@ -8137,10 +8090,6 @@ body {
   }
 }
 
-/* ==================================================
-   PRODUCTS — PLATFORM WORKFLOW
-================================================== */
-
 /* ---------- Section and container ---------- */
 
 .pwf-section {
@@ -8205,287 +8154,12 @@ section:has(+ #platform-workflow) {
   }
 }
 
-/* ---------- Main workflow panel ---------- */
-
-.pwf-panel {
-  position: relative;
-  padding: 28px;
-  border: 1px solid #d4eae4;
-  border-radius: 18px;
-  background: linear-gradient(
-    120deg,
-    #ecfaf4 0%,
-    #f1f7ff 52%,
-    #f8fbff 100%
-  );
-  box-shadow:
-    0 18px 42px rgba(40, 94, 132, 0.075),
-    0 4px 12px rgba(40, 94, 132, 0.035);
-}
-
-/* Panel header */
-
-.pwf-panel-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding-bottom: 21px;
-  border-bottom: 1px solid #e6edf4;
-}
-
-.pwf-panel-label {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  color: #435b75;
-  font-family: inherit;
-  font-size: 11px;
-  font-weight: 650;
-  letter-spacing: 0.12em;
-}
-
-.pwf-status-dot {
-  width: 7px;
-  height: 7px;
-  flex: 0 0 7px;
-  border-radius: 50%;
-  background: #00b887;
-}
-
-.pwf-panel-tag {
-  padding: 8px 11px;
-  border: 1px solid #d3e9e1;
-  border-radius: 6px;
-  color: #19866b;
-  background: #eef9f5;
-  font-family: inherit;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  white-space: nowrap;
-}
-
-/* ---------- Workflow layout ---------- */
-
-.pwf-flow {
-  display: flex;
-  align-items: stretch;
-  padding: 28px 0;
-}
-
-.pwf-flow-item {
-  display: flex;
-  flex: 1 1 0;
-  align-items: center;
-  min-width: 0;
-}
-
-/* ---------- Individual cards ---------- */
-
-.pwf-step {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  min-width: 0;
-  min-height: 260px;
-  padding: 20px 18px;
-  border: 1px solid #dce6ef;
-  border-radius: 13px;
-  background: #ffffff;
-  box-shadow: 0 5px 16px rgba(31, 65, 95, 0.045);
-  transition:
-    border-color 180ms ease,
-    box-shadow 180ms ease,
-    transform 180ms ease;
-}
-
-.pwf-step:hover {
-  transform: translateY(-3px);
-  border-color: #b8d8d0;
-  box-shadow: 0 12px 26px rgba(31, 65, 95, 0.085);
-}
-
-/* All cards stay white, including Application. */
-
-.pwf-step--application {
-  border-color: #dce6ef;
-  background: #ffffff;
-}
-
-/* Step label and icon placement */
-
-.pwf-step-top {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 28px;
-}
-
-.pwf-step-label {
-  padding-top: 6px;
-  color: #71859d;
-  font-family: inherit;
-  font-size: 10px;
-  font-weight: 600;
-  line-height: 1.5;
-  letter-spacing: 0.075em;
-}
-
-/* ---------- Icons ---------- */
-
-.pwf-icon {
-  display: grid;
-  width: 44px;
-  height: 44px;
-  flex: 0 0 44px;
-  place-items: center;
-  border: 1px solid transparent;
-  border-radius: 11px;
-}
-
-.pwf-icon svg {
-  display: block;
-  width: 23px;
-  height: 23px;
-}
-
-/* Application and Orchestrate — blue */
-
-.pwf-icon--blue {
-  border-color: #d4e5fa;
-  color: #4388d8;
-  background: #edf5ff;
-}
-
-/* Deploy and Observe — green */
-
-.pwf-icon--green {
-  border-color: #cfeee2;
-  color: #08a77c;
-  background: #e9f8f2;
-}
-
-/* ---------- Card typography ---------- */
-
-.pwf-step-copy h3 {
-  margin: 0 0 10px;
-  color: #172b42;
-  font-family: inherit;
-  font-size: 22px;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: -0.025em;
-}
-
-.pwf-step-copy p {
-  margin: 0;
-  color: #60738a;
-  font-family: inherit;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-/* Optional labels at the bottom of the first and last cards */
-
-.pwf-step-foot {
-  margin-top: auto;
-  padding-top: 22px;
-  color: #627b95;
-  font-family: inherit;
-  font-size: 9px;
-  font-weight: 650;
-  line-height: 1.5;
-  letter-spacing: 0.07em;
-}
-
-/* ---------- Connector arrows ---------- */
-
-.pwf-connector {
-  display: grid;
-  width: 28px;
-  flex: 0 0 28px;
-  place-items: center;
-  color: #91a6bb;
-}
-
-.pwf-connector svg {
-  display: block;
-  width: 19px;
-  height: 19px;
-}
-
-/* ---------- Footer note ---------- */
-
-.pwf-panel-bottom {
-  display: flex;
-  align-items: flex-start;
-  gap: 11px;
-  padding-top: 20px;
-  border-top: 1px solid #e6edf4;
-}
-
-.pwf-info-icon {
-  display: grid;
-  width: 23px;
-  height: 23px;
-  flex: 0 0 23px;
-  place-items: center;
-  color: #08a77c;
-}
-
-.pwf-info-icon svg {
-  display: block;
-  width: 20px;
-  height: 20px;
-}
-
-.pwf-panel-bottom p {
-  max-width: none;
-  margin: 1px 0 0;
-  color: #61748a;
-  font-family: inherit;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
 /* ---------- Tablet ---------- */
 
 @media (max-width: 1000px) {
   .pwf-heading-main {
     grid-template-columns: minmax(0, 1fr) minmax(220px, 0.8fr);
     gap: 28px;
-  }
-
-  .pwf-panel {
-    padding: 22px;
-  }
-
-  .pwf-flow {
-    padding: 24px 0;
-  }
-
-  .pwf-step {
-    min-height: 275px;
-    padding: 17px 12px;
-  }
-
-  .pwf-step-top {
-    margin-bottom: 23px;
-  }
-
-  .pwf-step-copy h3 {
-    font-size: 19px;
-  }
-
-  .pwf-step-copy p {
-    font-size: 13px;
-  }
-
-  .pwf-connector {
-    width: 22px;
-    flex-basis: 22px;
   }
 }
 
@@ -8519,87 +8193,6 @@ section:has(+ #platform-workflow) {
 .pwf-heading-main > p {
   max-width: 560px;
 }
-
-  .pwf-panel {
-    padding: 16px;
-    border-radius: 15px;
-  }
-
-  .pwf-panel-top {
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .pwf-panel-label {
-    font-size: 9px;
-  }
-
-  .pwf-panel-tag {
-    max-width: 125px;
-    white-space: normal;
-    text-align: center;
-    line-height: 1.5;
-  }
-
-  .pwf-flow {
-    flex-direction: column;
-    gap: 0;
-    padding: 22px 0;
-  }
-
-  .pwf-flow-item {
-    flex: none;
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .pwf-step {
-    min-height: unset;
-    padding: 18px;
-  }
-
-  .pwf-step-top {
-    margin-bottom: 19px;
-  }
-
-  .pwf-step-copy h3 {
-    font-size: 21px;
-  }
-
-  .pwf-step-copy p {
-    font-size: 14px;
-  }
-
-  .pwf-step-foot {
-    padding-top: 18px;
-  }
-
-  .pwf-connector {
-    width: 100%;
-    height: 36px;
-    flex: 0 0 36px;
-  }
-
-  .pwf-connector svg {
-    transform: rotate(90deg);
-  }
-
-  .pwf-panel-bottom p {
-    font-size: 12px;
-    line-height: 1.75;
-  }
-}
-
-/* ---------- Accessibility ---------- */
-
-@media (prefers-reduced-motion: reduce) {
-  .pwf-step {
-    transition: none;
-  }
-
-  .pwf-step:hover {
-    transform: none;
-  }
 }
 
 /* =========================================
@@ -8629,4 +8222,229 @@ section:has(+ #platform-workflow) {
     transform: none;
     transition: none;
   }
+}
+
+/* ---------- Lifecycle track ---------- */
+
+.pwf-track {
+  position: relative;
+  margin-top: 56px;
+  padding: 40px;
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(16, 185, 129, 0.18), transparent 45%),
+    radial-gradient(circle at 92% 100%, rgba(56, 189, 248, 0.14), transparent 45%),
+    #0f172a;
+  color: #e2e8f0;
+  box-shadow: 0 30px 60px -30px rgba(15, 23, 42, 0.55);
+}
+
+.pwf-track-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pwf-track-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #94a3b8;
+}
+
+.pwf-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #34d399;
+  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.18);
+}
+
+.pwf-track-count {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #34d399;
+  font-variant-numeric: tabular-nums;
+}
+
+.pwf-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 44px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pwf-rail {
+  position: absolute;
+  top: 27px;
+  left: 28px;
+  width: 75%;
+  height: 2px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.22);
+}
+
+.pwf-rail-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--pwf-progress, 0%);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #10b981, #38bdf8);
+  transition: width 0.6s ease;
+}
+
+.pwf-step {
+  position: relative;
+  padding-right: 28px;
+}
+
+.pwf-node {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 999px;
+  background: #1e293b;
+  color: #94a3b8;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.pwf-node svg {
+  width: 24px;
+  height: 24px;
+}
+
+.pwf-node:hover {
+  transform: translateY(-2px);
+}
+
+.pwf-node:focus-visible {
+  outline: 2px solid #34d399;
+  outline-offset: 4px;
+}
+
+.pwf-step.is-done .pwf-node {
+  border-color: rgba(16, 185, 129, 0.55);
+  color: #34d399;
+}
+
+.pwf-step.is-active .pwf-node {
+  border-color: #10b981;
+  background: #10b981;
+  color: #ffffff;
+  box-shadow: 0 0 0 8px rgba(16, 185, 129, 0.18);
+}
+
+.pwf-step-label {
+  display: block;
+  margin-top: 24px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #64748b;
+  transition: color 0.3s ease;
+}
+
+.pwf-step-copy h3 {
+  margin: 8px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #cbd5e1;
+  transition: color 0.3s ease;
+}
+
+.pwf-step-copy p {
+  max-width: 240px;
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #94a3b8;
+}
+
+.pwf-step.is-active .pwf-step-label {
+  color: #34d399;
+}
+
+.pwf-step.is-active .pwf-step-copy h3 {
+  color: #ffffff;
+}
+
+.pwf-track-note {
+  margin: 40px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+@media (max-width: 767px) {
+  .pwf-track {
+    padding: 28px 22px;
+  }
+
+  .pwf-steps {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .pwf-rail {
+    top: 28px;
+    width: 2px;
+    height: calc(100% - 56px);
+  }
+
+  .pwf-rail-fill {
+    display: none;
+  }
+
+  .pwf-step {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    column-gap: 18px;
+    padding-right: 0;
+  }
+
+  .pwf-step-label {
+    margin-top: 4px;
+  }
+}
+
+/* ---------- Capability explorer hint ---------- */
+
+.pcm-hint {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.pcm-hint svg {
+  width: 18px;
+  height: 18px;
+  color: #10b981;
 }

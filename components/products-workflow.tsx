@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 type WorkflowStep = {
   id: string;
@@ -69,50 +69,28 @@ const workflowSteps: WorkflowStep[] = [
   },
 ];
 
-function WorkflowIcon({
-  children,
-  variant,
-}: {
-  children: ReactNode;
-  variant: "blue" | "green";
-}) {
-  return (
-    <div className={`pwf-icon pwf-icon--${variant}`}>
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        {children}
-      </svg>
-    </div>
-  );
-}
-
-function WorkflowArrow() {
-  return (
-    <div className="pwf-connector" aria-hidden="true">
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="M4 12h16M14 6l6 6-6 6" />
-      </svg>
-    </div>
-  );
-}
-
 export default function ProductsWorkflow() {
   const sectionRef = useRef<HTMLElement | null>(null);
   const [hasEnteredView, setHasEnteredView] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  // Walk through the steps on its own until the visitor takes over.
+  useEffect(() => {
+    if (!hasEnteredView || isPaused) return;
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reduceMotion.matches) return;
+
+    const timer = window.setInterval(() => {
+      setActiveIndex((index) => (index + 1) % workflowSteps.length);
+    }, 3200);
+
+    return () => window.clearInterval(timer);
+  }, [hasEnteredView, isPaused]);
+
+  const lastIndex = workflowSteps.length - 1;
+  const progress = (activeIndex / lastIndex) * 100;
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -169,75 +147,83 @@ export default function ProductsWorkflow() {
           </div>
         </header>
 
-        <div className="pwf-panel">
-          <div className="pwf-panel-top">
-            <div className="pwf-panel-label">
-              <span className="pwf-status-dot" />
+        <div
+          className="pwf-track"
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+        >
+          <div className="pwf-track-head">
+            <span className="pwf-track-label">
+              <span className="pwf-status-dot" aria-hidden="true" />
               APPLICATION LIFECYCLE
-            </div>
+            </span>
 
-            <span className="pwf-panel-tag">CONCEPTUAL WORKFLOW</span>
+            <span className="pwf-track-count" aria-live="polite">
+              {String(activeIndex + 1).padStart(2, "0")} / {String(workflowSteps.length).padStart(2, "0")}
+            </span>
           </div>
 
-          <div className="pwf-flow">
-            {workflowSteps.map((step, index) => (
-              <div className="pwf-flow-item" key={step.id}>
-                <article className={`pwf-step pwf-step--${step.id}`}>
-                  <div className="pwf-step-top">
-                    <span className="pwf-step-label">{step.label}</span>
+          <ol className="pwf-steps">
+            <li className="pwf-rail" aria-hidden="true">
+              <span
+                className="pwf-rail-fill"
+                style={{ "--pwf-progress": `${progress}%` } as CSSProperties}
+              />
+            </li>
 
-                    <WorkflowIcon
-                      variant={
-                        step.id === "application" || step.id === "orchestrate"
-                          ? "blue"
-                          : "green"
-                      }
+            {workflowSteps.map((step, index) => {
+              const state =
+                index === activeIndex
+                  ? "is-active"
+                  : index < activeIndex
+                    ? "is-done"
+                    : "";
+
+              return (
+                <li
+                  key={step.id}
+                  className={`pwf-step ${state}`}
+                  aria-current={index === activeIndex ? "step" : undefined}
+                >
+                  <button
+                    type="button"
+                    className="pwf-node"
+                    onClick={() => setActiveIndex(index)}
+                    onFocus={() => {
+                      setIsPaused(true);
+                      setActiveIndex(index);
+                    }}
+                    onBlur={() => setIsPaused(false)}
+                    onMouseEnter={() => setActiveIndex(index)}
+                    aria-label={`${step.title}: ${step.description}`}
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
                     >
                       {step.icon}
-                    </WorkflowIcon>
-                  </div>
+                    </svg>
+                  </button>
 
                   <div className="pwf-step-copy">
+                    <span className="pwf-step-label">{step.label}</span>
                     <h3>{step.title}</h3>
                     <p>{step.description}</p>
                   </div>
+                </li>
+              );
+            })}
+          </ol>
 
-                  {index === 0 && (
-                    <span className="pwf-step-foot">STARTING POINT</span>
-                  )}
-
-                  {index === workflowSteps.length - 1 && (
-                    <span className="pwf-step-foot">
-                      OPERATIONAL VISIBILITY
-                    </span>
-                  )}
-                </article>
-
-                {index < workflowSteps.length - 1 && <WorkflowArrow />}
-              </div>
-            ))}
-          </div>
-
-          <div className="pwf-panel-bottom">
-            <span className="pwf-info-icon" aria-hidden="true">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <circle cx="12" cy="12" r="9" />
-                <path d="M12 11v5M12 8h.01" />
-              </svg>
-            </span>
-
-            <p>
-              Alur ini menghubungkan tiga kapabilitas utama, dari deployment
-              hingga pemantauan workload.
-            </p>
-          </div>
+          <p className="pwf-track-note">
+            Alur ini menghubungkan tiga kapabilitas utama, dari deployment
+            hingga pemantauan workload.
+          </p>
         </div>
       </div>
     </section>
