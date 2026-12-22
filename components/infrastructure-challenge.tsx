@@ -38,25 +38,25 @@ export default function InfrastructureChallenge() {
         <div className="challenge-reveal grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div>
             <div className="mb-5 flex items-center gap-3">
-              <span className="h-px w-10 bg-emerald-500" />
+              <span className="ark-eyebrow-line" />
 
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-500">
+              <p className="ark-eyebrow-text">
                 The Infrastructure Challenge
               </p>
             </div>
 
-            <h2 className="max-w-3xl text-4xl font-bold leading-[1.08] tracking-tight text-gray-900 sm:text-5xl lg:text-[3.4rem]">
+            <h2 className="max-w-3xl ark-title">
               Is Your Infrastructure
               <br />
               Ready for{" "}
-              <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+              <span className="ark-accent">
                 What&apos;s Next?
               </span>
             </h2>
           </div>
 
           <div className="lg:pb-1">
-            <p className="max-w-xl text-base leading-7 text-gray-600 sm:text-lg">
+            <p className="max-w-xl ark-desc">
               Seiring berkembangnya sistem digital, kebutuhan infrastructure
               juga ikut meningkat. Tanpa fondasi yang reliable, performa,
               keamanan, dan scalability dapat menjadi tantangan.

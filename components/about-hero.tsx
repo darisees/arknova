@@ -57,22 +57,22 @@ export default function AboutHero() {
 
         {/* Content */}
         <div className="about-hero-content">
-          <div className="about-hero-label">
-            <span />
-            <p>ABOUT ARKNOVA</p>
+          <div className="about-hero-label ark-eyebrow">
+            <span className="ark-eyebrow-line" />
+            <p className="ark-eyebrow-text">ABOUT ARKNOVA</p>
           </div>
 
-          <h1>
+          <h1 className="ark-title ark-title-hero">
             Built on
             <br />
-            <span>Protection.</span>
+            <span className="ark-accent">Protection.</span>
             <br />
-            <span className="about-hero-heading-nowrap">
+            <span className="ark-accent">
               Driven by Possibility.
             </span>
           </h1>
 
-          <p className="about-hero-subtitle">
+          <p className="about-hero-subtitle ark-desc">
             Infrastructure yang dirancang untuk melindungi apa yang penting
             dan membuka ruang untuk berkembang.
           </p>

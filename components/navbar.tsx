@@ -21,7 +21,7 @@ export default function Navbar() {
           className="text-xl font-bold tracking-tight text-gray-900"
         >
           ARK
-          <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+          <span className="ark-accent">
             NOVA
           </span>
         </Link>

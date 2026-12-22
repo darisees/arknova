@@ -71,19 +71,19 @@ export default function FAQ() {
       <div className="site-container">
         {/* Header */}
         <div className="faq-header">
-          <div className="faq-label-row">
-            <span className="faq-label-line faq-label-line-left" />
+          <div className="faq-label-row ark-eyebrow">
+            <span className="ark-eyebrow-line" />
 
-            <p className="faq-label">FAQ</p>
+            <p className="ark-eyebrow-text">FAQ</p>
 
-            <span className="faq-label-line faq-label-line-right" />
+            <span className="ark-eyebrow-line" />
           </div>
 
-          <h2>
-            Frequently Asked <span>Questions.</span>
+          <h2 className="ark-title">
+            Frequently Asked <span className="ark-accent">Questions.</span>
           </h2>
 
-          <p className="faq-description">
+          <p className="faq-description ark-desc">
             Pertanyaan umum tentang ARKNOVA, infrastructure, dan bagaimana
             kami membantu membangun fondasi digital.
           </p>

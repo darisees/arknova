@@ -258,19 +258,19 @@ export default function Team() {
         {/* Main content */}
         <div className="site-container team-content">
           <div className="team-header">
-            <div className="team-header-label">
-              <span className="team-header-line-left" />
-              <p>THE PEOPLE BEHIND ARKNOVA</p>
-              <span className="team-header-line-right" />
+            <div className="team-header-label ark-eyebrow">
+              <span className="ark-eyebrow-line" />
+              <p className="ark-eyebrow-text">THE PEOPLE BEHIND ARKNOVA</p>
+              <span className="ark-eyebrow-line" />
             </div>
 
-            <h2>
+            <h2 className="ark-title">
               Built by People.
               <br />
-              <span>Driven by Possibility.</span>
+              <span className="ark-accent">Driven by Possibility.</span>
             </h2>
 
-            <p className="team-header-description">
+            <p className="team-header-description ark-desc">
               Empat orang dengan perspektif berbeda yang membangun ARKNOVA
               sebagai satu foundation untuk what&apos;s next.
             </p>
