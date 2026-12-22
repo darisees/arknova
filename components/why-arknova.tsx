@@ -38,18 +38,18 @@ export default function WhyArknova() {
 
           {/* LEFT */}
           <div className="about-why-intro">
-            <div className="about-section-label">
-              <span />
-              <p>WHY ARKNOVA EXISTS</p>
+            <div className="about-section-label ark-eyebrow">
+              <span className="ark-eyebrow-line" />
+              <p className="ark-eyebrow-text">WHY ARKNOVA EXISTS</p>
             </div>
 
-            <h2>
+            <h2 className="ark-title">
               Infrastructure
               <br />
-              <span>should enable.</span>
+              <span className="ark-accent">should enable.</span>
             </h2>
 
-            <p className="about-why-lead">
+            <p className="about-why-lead ark-desc">
               Seiring berkembangnya digital products, infrastructure menjadi
               lebih dari sekadar servers dan systems. Infrastructure menjadi
               fondasi yang menentukan seberapa secure, reliable, dan efficient

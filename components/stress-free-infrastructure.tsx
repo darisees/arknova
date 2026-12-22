@@ -113,25 +113,25 @@ export default function StressFreeInfrastructure() {
         {/* Heading */}
         <div className="stress-free-heading mx-auto max-w-6xl text-center">
           <div className="mb-6 flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-emerald-500" />
+            <span className="ark-eyebrow-line" />
 
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-500">
+            <p className="ark-eyebrow-text">
               Stress-Free Infrastructure
             </p>
 
-            <span className="h-px w-8 bg-sky-400" />
+            <span className="ark-eyebrow-line" />
           </div>
 
-          <h2 className="text-4xl font-bold leading-[1.08] tracking-tight text-gray-900 sm:text-5xl lg:text-[3.6rem]">
+          <h2 className="ark-title">
             Infrastructure That Works.
             <br />
             So You{" "}
-            <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+            <span className="ark-accent">
               Focus on What Matters.
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg">
+          <p className="mx-auto mt-6 max-w-2xl ark-desc">
             ARKNOVA membantu menangani fondasi cloud infrastructure agar
             aplikasi, data, dan workload dapat berjalan dengan reliable. Tim
             dapat fokus membangun produk tanpa terbebani kompleksitas

@@ -48,18 +48,18 @@ export default function FinalCTA() {
 
           {/* Content */}
           <div className="final-cta-content">
-            <div className="final-cta-label">
-              <span className="final-cta-label-line" />
-              <p>LET&apos;S BUILD WHAT&apos;S NEXT</p>
+            <div className="final-cta-label ark-eyebrow">
+              <span className="ark-eyebrow-line" />
+              <p className="ark-eyebrow-text">LET&apos;S BUILD WHAT&apos;S NEXT</p>
             </div>
 
-            <h2>
+            <h2 className="ark-title">
               Ready to Build
               <br />
-              <span>What&apos;s Next?</span>
+              <span className="ark-accent">What&apos;s Next?</span>
             </h2>
 
-            <p className="final-cta-description">
+            <p className="final-cta-description ark-desc">
               Infrastruktur yang tepat memberi lebih banyak ruang untuk fokus
               pada product, innovation, dan growth.
             </p>

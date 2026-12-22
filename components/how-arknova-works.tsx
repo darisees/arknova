@@ -136,23 +136,23 @@ export default function HowArknovaWorks() {
           ========================================= */}
           <div className="how-arknova-intro lg:-translate-y-5 lg:sticky lg:top-28">
             <div className="mb-6 flex items-center gap-3">
-              <span className="h-px w-10 bg-emerald-500" />
+              <span className="ark-eyebrow-line" />
 
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-500">
+              <p className="ark-eyebrow-text">
                 How ARKNOVA Works
               </p>
             </div>
 
-            <h2 className="max-w-xl text-4xl font-bold leading-[1.08] tracking-tight text-gray-900 sm:text-5xl lg:text-[3.7rem]">
+            <h2 className="max-w-2xl ark-title">
               From Infrastructure
               <br />
               to{" "}
-              <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+              <span className="ark-accent">
                 What&apos;s Next.
               </span>
             </h2>
 
-            <p className="mt-6 max-w-lg text-base leading-7 text-gray-600 sm:text-lg">
+            <p className="mt-6 max-w-lg ark-desc">
               Setiap workload memiliki kebutuhan yang berbeda. ARKNOVA membangun
               dan mengelola fondasi infrastructure melalui proses yang terarah,
               dari memahami kebutuhan hingga siap berkembang.

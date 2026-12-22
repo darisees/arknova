@@ -150,19 +150,19 @@ export default function ProductsWorkflow() {
     >
       <div className="pwf-container">
         <header className="pwf-heading">
-          <div className="pwf-eyebrow">
-            <span className="pwf-eyebrow-line" />
-            <span>PLATFORM WORKFLOW</span>
+          <div className="pwf-eyebrow ark-eyebrow">
+            <span className="ark-eyebrow-line" />
+            <span className="ark-eyebrow-text">PLATFORM WORKFLOW</span>
           </div>
 
           <div className="pwf-heading-main">
-            <h2 id="pwf-title">
+            <h2 id="pwf-title" className="ark-title">
               From application
               <br />
-              to <span className="pwf-gradient">runtime visibility.</span>
+              to <span className="ark-accent">runtime visibility.</span>
             </h2>
 
-            <p>
+            <p className="ark-desc">
               Explore how application deployment, workload orchestration, and
               observability connect within the ARKNOVA platform concept.
             </p>

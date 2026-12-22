@@ -98,24 +98,24 @@ export default function TechnologyStack() {
           }`}
         >
           <div className="mb-6 flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-emerald-500" />
+            <span className="ark-eyebrow-line" />
 
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-500">
+            <p className="ark-eyebrow-text">
               Technology Stack
             </p>
 
-            <span className="h-px w-8 bg-sky-400" />
+            <span className="ark-eyebrow-line" />
           </div>
 
-          <h2 className="text-4xl font-bold leading-[1.08] tracking-tight text-gray-900 sm:text-5xl lg:text-[3.6rem]">
+          <h2 className="ark-title">
             Technology That
             <br />
-            <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+            <span className="ark-accent">
               Powers ARKNOVA.
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg">
+          <p className="mx-auto mt-6 max-w-2xl ark-desc">
             A technology ecosystem designed to support modern cloud
             infrastructure, from deployment and orchestration to monitoring,
             networking, and data.

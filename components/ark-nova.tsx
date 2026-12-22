@@ -37,20 +37,20 @@ export default function ArkNova() {
         {/* HEADER */}
         <div className="ark-nova-header">
           <div className="ark-nova-header-main">
-            <div className="about-section-label">
-              <span />
-              <p>THE NAME BEHIND ARKNOVA</p>
+            <div className="about-section-label ark-eyebrow">
+              <span className="ark-eyebrow-line" />
+              <p className="ark-eyebrow-text">THE NAME BEHIND ARKNOVA</p>
             </div>
 
-            <h2>
+            <h2 className="ark-title">
               Two Ideas.
               <br />
-              <span>One Foundation.</span>
+              <span className="ark-accent">One Foundation.</span>
             </h2>
           </div>
 
           <div className="ark-nova-header-description">
-            <p>
+            <p className="ark-desc">
               ARKNOVA lahir dari dua ide yang menjadi dasar cara kami
               membangun infrastructure: protection untuk menjaga apa yang
               penting, dan possibility untuk membuka ruang bagi apa yang

@@ -312,19 +312,19 @@ export default function ProductsCapabilities() {
         {/* Section introduction */}
 
         <div className="pc-intro">
-          <div className="product-hero-eyebrow">
-            <span className="product-eyebrow-line" />
-            <span>CAPABILITY EXPLORER</span>
+          <div className="product-hero-eyebrow ark-eyebrow">
+            <span className="ark-eyebrow-line" />
+            <span className="ark-eyebrow-text">CAPABILITY EXPLORER</span>
           </div>
 
           <div className="pc-intro-grid">
-            <h2 id="pc-heading">
+            <h2 id="pc-heading" className="ark-title">
               From release to runtime.
               <br />
-              <span>See the bigger picture.</span>
+              <span className="ark-accent">See the bigger picture.</span>
             </h2>
 
-            <p>
+            <p className="ark-desc">
               Lihat bagaimana ARKNOVA membantu tim merilis aplikasi, mengelola
               layanan, dan memantau infrastruktur dengan lebih terarah.
             </p>

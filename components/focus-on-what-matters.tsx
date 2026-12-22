@@ -127,24 +127,24 @@ export default function FocusOnWhatMatters() {
           }`}
         >
           <div className="mb-6 flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-emerald-500" />
+            <span className="ark-eyebrow-line" />
 
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-500">
+            <p className="ark-eyebrow-text">
               Focus on What Matters
             </p>
 
-            <span className="h-px w-8 bg-sky-400" />
+            <span className="ark-eyebrow-line" />
           </div>
 
-          <h2 className="text-4xl font-bold leading-[1.08] tracking-tight text-gray-900 sm:text-5xl lg:text-[3.7rem]">
+          <h2 className="ark-title">
             You Build the Experience.
             <br />
-            <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+            <span className="ark-accent">
               We Power What&apos;s Behind It.
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg">
+          <p className="mx-auto mt-6 max-w-2xl ark-desc">
             ARKNOVA menangani fondasi cloud infrastructure di balik produk
             digital, sehingga tim dapat lebih fokus membangun, melayani
             pengguna, dan menciptakan apa yang berikutnya.
@@ -173,7 +173,7 @@ export default function FocusOnWhatMatters() {
                 <span className="flex items-center gap-2 text-sm font-semibold">
                   <span className="focus-status-dot h-2 w-2 rounded-full bg-emerald-500" />
 
-                  <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+                  <span className="ark-accent">
                     Live
                   </span>
                 </span>
@@ -356,7 +356,7 @@ export default function FocusOnWhatMatters() {
 
                 <h3 className="mt-3 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                   ARK
-                  <span className="bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+                  <span className="ark-accent">
                     NOVA
                   </span>
                 </h3>

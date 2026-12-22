@@ -202,20 +202,20 @@ export default function ProductsHero() {
       <div className="product-hero-container">
         {/* Hero copy */}
         <div className="product-hero-copy">
-          <div className="product-hero-eyebrow">
-            <span className="product-eyebrow-line" />
-            <span>THE INFRASTRUCTURE LAYER</span>
+          <div className="product-hero-eyebrow ark-eyebrow">
+            <span className="ark-eyebrow-line" />
+            <span className="ark-eyebrow-text">THE INFRASTRUCTURE LAYER</span>
           </div>
 
-          <h1>
+          <h1 className="ark-title ark-title-hero">
             Your applications.
             <br />
-            <span>One connected</span>
+            <span className="ark-accent">One connected</span>
             <br />
             foundation.
           </h1>
 
-          <p className="product-hero-description">
+          <p className="product-hero-description ark-desc">
             Satu konsep platform untuk menghubungkan deployment aplikasi,
             orkestrasi container, dan pemantauan infrastruktur dalam satu alur
             yang terintegrasi.

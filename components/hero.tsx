@@ -95,11 +95,11 @@ export default function Hero() {
           {/* LEFT - Hero Text */}
           <div className="relative z-10 max-w-xl">
             {/* Heading */}
-            <h1 className="text-5xl font-bold leading-[1.05] tracking-tight text-gray-900 sm:text-6xl lg:text-[4.15rem]">
+            <h1 className="ark-title ark-title-hero">
               Infrastructure
               <br />
               for{" "}
-              <span className="inline-block bg-gradient-to-r from-emerald-500 to-sky-400 bg-clip-text text-transparent">
+              <span className="inline-block ark-accent">
                 {displayText}
                 <span className="ml-1 inline-block animate-pulse text-emerald-500">
                   |
@@ -115,7 +115,7 @@ export default function Hero() {
             </p>
 
             {/* Description */}
-            <p className="mt-5 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg">
+            <p className="mt-5 max-w-2xl ark-desc">
               ARKNOVA menyediakan fondasi cloud infrastructure yang aman,
               reliable, dan scalable untuk membantu melindungi aset digital
               dan mendukung perkembangan teknologi masa depan.
