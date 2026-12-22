@@ -222,13 +222,13 @@ export default function ProductsHero() {
           </p>
 
           <div className="product-hero-actions">
-            <a className="product-primary-button" href="#platform-architecture">
+            <a className="ark-btn ark-btn-primary" href="#platform-architecture">
               Explore Platform
-              <span aria-hidden="true">→</span>
+              <span className="ark-btn-arrow" aria-hidden="true">→</span>
             </a>
 
             <a
-              className="product-secondary-button"
+              className="ark-btn ark-btn-outline"
               href="#platform-architecture"
             >
               View Architecture

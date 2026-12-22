@@ -111,6 +111,93 @@ body {
   color: #64748b;
 }
 
+/* =========================================
+   SHARED BUTTONS
+   One shape and one hover for every button;
+   only the colour variant changes
+   ========================================= */
+
+.ark-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0 1.5rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.ark-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -10px rgba(15, 23, 42, 0.35);
+}
+
+.ark-btn:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: 3px;
+}
+
+.ark-btn-arrow {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.ark-btn:hover .ark-btn-arrow {
+  transform: translateX(4px);
+}
+
+.ark-btn-primary {
+  background: #10b981;
+  color: #ffffff;
+}
+
+.ark-btn-primary:hover {
+  background: #059669;
+}
+
+.ark-btn-dark {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.ark-btn-dark:hover {
+  background: #059669;
+}
+
+.ark-btn-outline {
+  border-color: #e2e8f0;
+  background: #ffffff;
+  color: #334155;
+}
+
+.ark-btn-outline:hover {
+  border-color: #6ee7b7;
+  color: #059669;
+}
+
+.ark-btn-sm {
+  min-height: 40px;
+  padding: 0 1.1rem;
+  font-size: 0.8125rem;
+}
+
 /* Hero illustration animation */
 .hero-illustration {
   animation: hero-float 5s ease-in-out infinite;
@@ -795,10 +882,6 @@ body {
 
 .how-arknova-visible .how-arknova-intro {
   animation: how-intro-in 0.8s ease-out both;
-}
-
-.how-arknova-cta {
-  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
 }
 
 /* ========================================
@@ -2023,43 +2106,6 @@ body {
    BUTTON
 ======================================== */
 
-.final-cta-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin-top: 2rem;
-
-  border-radius: 9999px;
-  background: #10b981;
-  padding: 0.85rem 1.3rem;
-
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #ffffff;
-  text-decoration: none;
-
-  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.18);
-
-  transition:
-    transform 0.3s ease,
-    background-color 0.3s ease,
-    gap 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-.final-cta-button:hover {
-  gap: 0.8rem;
-  background: #059669;
-  transform: translateY(-2px);
-
-  box-shadow: 0 14px 30px rgba(16, 185, 129, 0.24);
-}
-
-.final-cta-arrow {
-  height: 18px;
-  width: 18px;
-}
-
 /* ========================================
    PERSON
 ======================================== */
@@ -2257,10 +2303,6 @@ body {
 .final-cta-description {
   margin-top: 1.25rem;
 }
-
-  .final-cta-button {
-    margin-top: 1.5rem;
-  }
 
   /* ====================================
      MOBILE PERSON
@@ -5119,51 +5161,6 @@ body {
    VIEW PROFILE BUTTON
 ========================================================= */
 
-.team-profile-button {
-  display: inline-flex;
-
-  align-items: center;
-  justify-content: center;
-
-  gap: 0.45rem;
-
-  margin-top: 0.9rem;
-
-  padding: 0;
-
-  border: 0;
-
-  background: transparent;
-
-  color: #64748b;
-
-  font-family: inherit;
-
-  font-size: 0.78rem;
-
-  font-weight: 600;
-
-  cursor: pointer;
-
-  transition:
-    color 0.2s ease,
-    gap 0.2s ease;
-}
-
-.team-profile-button:hover {
-  color: #10b981;
-
-  gap: 0.65rem;
-}
-
-.team-profile-button span {
-  transition: transform 0.2s ease;
-}
-
-.team-profile-button:hover span {
-  transform: translateX(3px);
-}
-
 /* =========================================================
    PROFILE MODAL
 ========================================================= */
@@ -5764,23 +5761,8 @@ body {
 }
 
 /* Discover button */
-.team-profile-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 15px;
-  font-weight: 600;
-}
 
 /* Arrow interaction */
-.team-profile-arrow {
-  display: inline-block;
-  transition: transform 180ms ease;
-}
-
-.team-profile-button:hover .team-profile-arrow {
-  transform: translate(2px, -2px);
-}
 
 /* Mobile adjustment */
 @media (max-width: 640px) {
@@ -5805,32 +5787,6 @@ body {
   font-size: 15px;
   line-height: 1.5;
   font-weight: 500;
-}
-
-.team-profile-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 9px 14px;
-  border: 1px solid currentColor;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  transition:
-    background-color 180ms ease,
-    color 180ms ease,
-    border-color 180ms ease;
-}
-
-.team-profile-button:hover {
-  background-color: #10b981;
-  border-color: #10b981;
-  color: #ffffff;
-}
-
-.team-profile-button:hover .team-profile-arrow {
-  transform: none;
 }
 
 /* Mobile adjustment */
@@ -6096,77 +6052,6 @@ body {
   flex-wrap: wrap;
   gap: 16px;
   margin-top: 48px;
-}
-
-.product-primary-button,
-.product-secondary-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  min-height: 49px;
-  padding: 0 23px;
-  border: 1px solid #e2e8f0;
-  border-radius: 999px;
-  background: #fff;
-  color: #334155;
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.2;
-  white-space: nowrap;
-  text-decoration: none;
-  box-shadow: 0 2px 3px rgba(15, 23, 42, 0.09);
-  transition:
-    color 300ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 300ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.product-primary-button {
-  border-color: #10b981;
-  background: #10b981;
-  color: #fff;
-  box-shadow: 0 7px 16px rgba(16, 185, 129, 0.2);
-}
-
-.product-primary-button:hover {
-  transform: translateY(-2px);
-  border-color: #059669;
-  background: #059669;
-  box-shadow: 0 10px 22px rgba(16, 185, 129, 0.25);
-}
-
-.product-secondary-button:hover {
-  transform: translateY(-2px);
-  border-color: #a7f3d0;
-  background: #fafffd;
-  color: #059669;
-  box-shadow: 0 5px 12px rgba(15, 23, 42, 0.09);
-}
-
-.product-text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: #475569;
-  font-size: 12px;
-  font-weight: 500;
-  text-decoration: none;
-  transition: color 180ms ease;
-}
-
-.product-text-link:hover {
-  color: #10b981;
-}
-
-.product-primary-button:focus-visible,
-.product-secondary-button:focus-visible,
-.product-text-link:focus-visible {
-  outline: 2px solid #60a5fa;
-  outline-offset: 4px;
 }
 
 /* ==================================================
@@ -6620,13 +6505,6 @@ body {
   .product-hero-actions {
     gap: 12px;
     margin-top: 32px;
-  }
-
-  .product-primary-button,
-  .product-secondary-button {
-    min-height: 46px;
-    padding-inline: 18px;
-    font-size: 13px;
   }
 
   /* Keep both layers visible on mobile */

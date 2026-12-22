@@ -160,10 +160,10 @@ export default function HowArknovaWorks() {
 
             <a
               href="#products"
-              className="how-arknova-cta group mt-8 inline-flex items-center gap-2 rounded-full bg-gray-900 px-6 py-3.5 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-emerald-600"
+              className="ark-btn ark-btn-dark mt-8"
             >
               Explore ARKNOVA
-              <span className="transition-transform duration-300 group-hover:translate-x-1">
+              <span className="ark-btn-arrow" aria-hidden="true">
                 →
               </span>
             </a>

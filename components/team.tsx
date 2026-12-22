@@ -306,7 +306,7 @@ export default function Team() {
 
                   <button
                     type="button"
-                    className="team-profile-button"
+                    className="ark-btn ark-btn-outline ark-btn-sm mt-4"
                     onClick={() => setSelectedMember(member)}
                   >
                     View Profile

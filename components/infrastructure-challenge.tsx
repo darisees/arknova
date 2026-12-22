@@ -146,10 +146,10 @@ export default function InfrastructureChallenge() {
 
             <a
               href="#stress-free"
-              className="group inline-flex shrink-0 items-center gap-2 self-start rounded-full bg-gray-900 px-5 py-3 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-emerald-600 sm:self-center"
+              className="ark-btn ark-btn-dark shrink-0 self-start sm:self-center"
             >
               Meet ARKNOVA
-              <span className="transition-transform duration-300 group-hover:translate-x-1">
+              <span className="ark-btn-arrow" aria-hidden="true">
                 →
               </span>
             </a>
