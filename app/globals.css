@@ -8448,3 +8448,104 @@ section:has(+ #platform-workflow) {
   height: 18px;
   color: #10b981;
 }
+
+/* =========================================
+   CONTACT PAGE
+   ========================================= */
+
+.contact-page {
+  background:
+    radial-gradient(circle at 10% 0%, rgba(16, 185, 129, 0.08), transparent 40%),
+    radial-gradient(circle at 90% 30%, rgba(56, 189, 248, 0.08), transparent 40%),
+    #ffffff;
+}
+
+.contact-hero {
+  padding-top: 9rem;
+  padding-bottom: 7rem;
+  text-align: center;
+}
+
+.contact-eyebrow {
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.contact-lead {
+  max-width: 36rem;
+  margin: 1.5rem auto 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 52rem;
+  margin: 3.5rem auto 0;
+  text-align: left;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.5rem;
+  background: #ffffff;
+  box-shadow: 0 20px 40px -28px rgba(15, 23, 42, 0.35);
+}
+
+.contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.875rem;
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.contact-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.contact-card h2 {
+  margin: 1.25rem 0 0;
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.contact-card p {
+  flex: 1;
+  margin: 0.5rem 0 1.75rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #64748b;
+}
+
+.contact-soon {
+  cursor: default;
+  color: #94a3b8;
+}
+
+.contact-soon:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: #e2e8f0;
+  color: #94a3b8;
+}
+
+@media (max-width: 767px) {
+  .contact-hero {
+    padding-top: 7rem;
+    padding-bottom: 5rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

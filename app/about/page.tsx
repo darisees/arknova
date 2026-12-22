@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/navbar";
 import AboutHero from "@/components/about-hero";
 import WhyArknova from "@/components/why-arknova";
 import ArkNova from "@/components/ark-nova";
@@ -15,7 +14,6 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <Navbar />
 
       <main>
         <AboutHero />

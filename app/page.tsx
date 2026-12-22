@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/navbar";
 import Hero from "@/components/hero";
 import InfrastructureChallenge from "@/components/infrastructure-challenge";
 import StressFreeInfrastructure from "@/components/stress-free-infrastructure";
@@ -19,7 +18,6 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main>
-      <Navbar />
       <Hero />
       <InfrastructureChallenge />
       <StressFreeInfrastructure />
